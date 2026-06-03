@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Fabricio Oliveira — Portfólio Imersivo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Three.js Canvas -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- UI Overlay (Fixo em todas as cenas) -->
+    <header class="hud-header">
+        <div class="logo">&lt;FO /&gt;</div>
+        <div class="status-indicator">Sistema Online // Iniciando Jornada</div>
+    </header>
+
+    <!-- Indicador de Navegação Lateral -->
+    <nav class="scene-nav">
+        <ul>
+            <li class="nav-dot active" data-index="0"><span>Início</span></li>
+            <li class="nav-dot" data-index="1"><span>Sobre</span></li>
+            <li class="nav-dot" data-index="2"><span>Skills</span></li>
+            <li class="nav-dot" data-index="3"><span>Experiência</span></li>
+            <li class="nav-dot" data-index="4"><span>Formação</span></li>
+            <li class="nav-dot" data-index="5"><span>Contato</span></li>
+        </ul>
+    </nav>
+
+    <!-- Contêiner de Cenas -->
+    <main id="scene-container">
+        
+        <!-- CENA 0: HERO -->
+        <section class="scene" id="scene-0">
+            <div class="scene-content text-center">
+                <p class="anim-elem greeting">Iniciando sistema...</p>
+                <h1 class="anim-elem title"><span class="gradient-text">Fabricio Oliveira</span></h1>
+                <h2 class="anim-elem role">Analista de Dados & Front-end</h2>
+                <div class="anim-elem scroll-hint mt-8">
+                    <div class="mouse-icon"></div>
+                    <p>Role para iniciar a jornada</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CENA 1: SOBRE -->
+        <section class="scene" id="scene-1">
+            <div class="scene-content flex-row">
+                <div class="anim-elem image-box">
+                    <div class="image-glow"></div>
+                    <img src="assets/avatar.png" alt="Fabricio Oliveira" class="avatar-img">
+                </div>
+                <div class="text-box">
+                    <p class="anim-elem scene-label">// 01_PROFILE</p>
+                    <h2 class="anim-elem title-sm">Resiliência, Código e <br><span class="gradient-text">Inovação</span></h2>
+                    <p class="anim-elem desc">
+                        Sou estudante de Análise e Desenvolvimento de Sistemas na Fatec e apaixonado por tecnologia. Com uma trajetória de superação desde a ETEC de Itaquaquecetuba e Instituto PROA, aprendi que <strong>a vida muda quando a gente decide mudar</strong>.<br><br>
+                        Atualmente sou <strong>Estagiário em Análise de Dados no Itaú Unibanco</strong>, atuando com o ecossistema AWS. Tenho sólida experiência Front-end no <strong>SBT</strong> e liderança em projetos premiados como a MoveNow. 
+                    </p>
+                    <div class="anim-elem stats-grid mt-4">
+                        <div class="stat"><span class="num">3+</span><span class="lbl">Anos Exp.</span></div>
+                        <div class="stat"><span class="num">4</span><span class="lbl">Empresas</span></div>
+                        <div class="stat"><span class="num">Top 1</span><span class="lbl">Demoday</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CENA 2: SKILLS -->
+        <section class="scene" id="scene-2">
+            <div class="scene-content text-center full-width">
+                <p class="anim-elem scene-label">// 02_ARSENAL</p>
+                <h2 class="anim-elem title-sm mb-8">Tecnologias & <span class="gradient-text">Ferramentas</span></h2>
+                
+                <div class="skills-showcase">
+                    <div class="skill-group anim-elem">
+                        <h3>☁️ Cloud & Dados</h3>
+                        <div class="tags">
+                            <span>Python</span><span>SQL</span><span>AWS Glue</span><span>Athena</span><span>Amazon S3</span>
+                            <span>QuickSight</span><span>SageMaker</span>
+                        </div>
+                    </div>
+                    <div class="skill-group anim-elem">
+                        <h3>💻 Front-end & Core</h3>
+                        <div class="tags">
+                            <span>React.js</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span>
+                            <span>Java</span><span>HTML/CSS</span><span>Figma</span>
+                        </div>
+                    </div>
+                    <div class="skill-group anim-elem">
+                        <h3>🛠️ Ferramentas</h3>
+                        <div class="tags">
+                            <span>Git</span><span>GitHub</span><span>Jira</span><span>Metodologias Ágeis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CENA 3: EXPERIENCE -->
+        <section class="scene" id="scene-3">
+            <div class="scene-content">
+                <p class="anim-elem scene-label">// 03_JOURNEY</p>
+                <h2 class="anim-elem title-sm mb-8">Trajetória <span class="gradient-text">Profissional</span></h2>
+                
+                <div class="cards-layout grid-4">
+                    <div class="glass-card anim-elem">
+                        <div class="card-header">
+                            <h3>Itaú Unibanco</h3>
+                            <span class="badge active">Atual</span>
+                        </div>
+                        <h4>Analista de Dados</h4>
+                        <p class="date">Abr 2025 - Presente</p>
+                        <p class="small-desc">Apoio na automação e visualização de dados. Criação de jobs no AWS Glue, otimização de queries no Athena e desenvolvimento de dashboards no QuickSight para crédito imobiliário.</p>
+                    </div>
+
+                    <div class="glass-card anim-elem">
+                        <div class="card-header">
+                            <h3>SBT</h3>
+                        </div>
+                        <h4>Desenvolvedor Front-end</h4>
+                        <p class="date">Out 2023 - Fev 2025</p>
+                        <p class="small-desc">Desenvolvimento web focado em performance com Next.js e TypeScript. Apoio em projetos Vue.js, testes unitários e colaboração usando Git e metodologia ágil (Scrum).</p>
+                    </div>
+
+                    <div class="glass-card anim-elem">
+                        <div class="card-header">
+                            <h3>Apprenty</h3>
+                        </div>
+                        <h4>Apprenter</h4>
+                        <p class="date">Ago 2023 - Set 2023</p>
+                        <p class="small-desc">Criação de dashboards estratégicos para monitoramento de CRM, churn e leads. Simulação de ambiente corporativo com foco prático em análise de dados para negócios.</p>
+                    </div>
+
+                    <div class="glass-card anim-elem">
+                        <div class="card-header">
+                            <h3>MoveNow 🏆</h3>
+                            <span class="badge prize">Premiado</span>
+                        </div>
+                        <h4>Desenvolvedor Front-end</h4>
+                        <p class="date">Fev 2023 - Jul 2023</p>
+                        <p class="small-desc">Melhor projeto entre 20 equipes no PROA. Coleta de dados, prototipagem no Figma e criação do front-end em React focado em soluções para caminhoneiros autônomos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CENA 4: EDUCATION -->
+        <section class="scene" id="scene-4">
+            <div class="scene-content text-center">
+                <p class="anim-elem scene-label">// 04_KNOWLEDGE</p>
+                <h2 class="anim-elem title-sm mb-8">Formação & <span class="gradient-text">Certificações</span></h2>
+                
+                <div class="cards-layout grid-4">
+                    <div class="glass-card anim-elem text-left">
+                        <div class="icon-lg">🎓</div>
+                        <h3>FATEC Zona Leste</h3>
+                        <h4>Análise e Desenv. de Sistemas</h4>
+                        <p class="date mt-2">Ago 2024 – Dez 2027</p>
+                    </div>
+                    
+                    <div class="glass-card anim-elem text-left">
+                        <div class="icon-lg">🏫</div>
+                        <h3>Instituto PROA</h3>
+                        <h4>Desenv. de Sistemas / Java</h4>
+                        <p class="date mt-2">Fev 2023 – Jul 2023</p>
+                    </div>
+
+                    <div class="glass-card anim-elem text-left">
+                        <div class="icon-lg">🏫</div>
+                        <h3>ETEC Itaquaquecetuba</h3>
+                        <h4>Técnico em Desenv. Sistemas</h4>
+                        <p class="date mt-2">Concluído</p>
+                    </div>
+
+                    <div class="glass-card anim-elem text-left">
+                        <div class="icon-lg">🌍</div>
+                        <h3>EF SET Inglês B1</h3>
+                        <h4>Nível Intermediário</h4>
+                        <p class="date mt-2">Out 2025</p>
+                    </div>
+                </div>
+                
+                <p class="anim-elem mt-6 text-muted">E mais certificações em Data Science, React e AWS Cloud Foundations.</p>
+            </div>
+        </section>
+
+        <!-- CENA 5: CONTACT -->
+        <section class="scene" id="scene-5">
+            <div class="scene-content text-center">
+                <p class="anim-elem scene-label">// 05_TRANSMISSION</p>
+                <h2 class="anim-elem title">Vamos <span class="gradient-text">Conversar</span></h2>
+                <p class="anim-elem desc-center mt-4 mb-8">Pronto para criar impacto através de dados e interfaces? <br>Entre em contato pelas redes abaixo.</p>
+                
+                <div class="contact-buttons anim-elem">
+                    <a href="https://www.linkedin.com/in/fabriciooliveira8/" target="_blank" class="btn-neon">LinkedIn</a>
+                    <a href="https://github.com/fabriciooliveira8" target="_blank" class="btn-neon">GitHub</a>
+                    <a href="mailto:contato@exemplo.com" class="btn-neon">E-mail</a>
+                </div>
+                
+                <p class="anim-elem mt-12 footer-txt">Feito com 💜 por Fabricio Oliveira</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Observer.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
